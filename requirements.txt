@@ -1,0 +1,8 @@
+pyspark
+setuptools
+pyarrow
+pandas
+pydantic
+kafka-python
+pytest
+pytest-mock
